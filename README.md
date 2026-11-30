@@ -459,6 +459,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 436 – LeetCode 3946: Maximum Number of Items From Sale I](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I) – 27 Nov 2026
 - ✅ [Day 437 – LeetCode 3947: Maximum Number of Items From Sale II](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II) – 28 Nov 2026
 - ✅ [Day 438 – LeetCode 2076: Process Restricted Friend Requests](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2076.%20Process%20Restricted%20Friend%20Requests) – 29 Nov 2026
+- ✅ [Day 439 – LeetCode 1357: Apply Discount Every n Orders](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1357.%20Apply%20Discount%20Every%20n%20Orders) – 30 Nov 2026
 
 
 
