@@ -464,7 +464,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 441 – LeetCode 1202: Smallest String With Swaps](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1202.%20Smallest%20String%20With%20Swaps) – 2 Dec 2026
 - ✅ [Day 442 – LeetCode 1203: Sort Items by Groups Respecting Dependencies](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies) – 3 Dec 2026
 - ✅ [Day 443 – LeetCode 3884: First Matching Character From Both Ends](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3884.%20First%20Matching%20Character%20From%20Both%20Ends) – 4 Dec 2026
-
+- ✅ [Day 444 – LeetCode 3561: Resulting String After Adjacent Removals](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3561.%20Resulting%20String%20After%20Adjacent%20Removals) – 5 Dec 2026
 
 
 
