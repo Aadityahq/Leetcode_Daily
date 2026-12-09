@@ -468,6 +468,9 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 445 – LeetCode 2097: Valid Arrangement of Pairs](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2097.%20Valid%20Arrangement%20of%20Pairs) – 6 Dec 2026
 - ✅ [Day 446 – LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) – 7 Dec 2026
 - ✅ [Day 447 – LeetCode 2256: Minimum Average Difference](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2256.%20Minimum%20Average%20Difference) – 8 Dec 2026
+- ✅ [Day 448 – LeetCode 2301: Match Substring After Replacement](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2301.%20Match%20Substring%20After%20Replacement) – 9 Dec 2026
+
+
 
 
 ---
