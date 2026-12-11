@@ -470,6 +470,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 447 – LeetCode 2256: Minimum Average Difference](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2256.%20Minimum%20Average%20Difference) – 8 Dec 2026
 - ✅ [Day 448 – LeetCode 2301: Match Substring After Replacement](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2301.%20Match%20Substring%20After%20Replacement) – 9 Dec 2026
 - ✅ [Day 449 – LeetCode 2295: Replace Elements in an Array](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2295.%20Replace%20Elements%20in%20an%20Array) – 10 Dec 2026
+- ✅ [Day 450 – LeetCode 3983: Subsequence After One Replacement](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3983.%20Subsequence%20After%20One%20Replacement) – 11 Dec 2026
 
 
 
