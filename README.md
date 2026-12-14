@@ -473,7 +473,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 450 – LeetCode 3983: Subsequence After One Replacement](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3983.%20Subsequence%20After%20One%20Replacement) – 11 Dec 2026
 - ✅ [Day 451 – LeetCode 3732: Maximum Product of Three Elements After One Replacement](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) – 12 Dec 2026
 - ✅ [Day 452 – LeetCode 1844: Replace All Digits with Characters](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1844.%20Replace%20All%20Digits%20with%20Characters) – 13 Dec 2026
-
+- ✅ [Day 453 – LeetCode 2088: Count Fertile Pyramids in a Land](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land) – 14 Dec 2026
 
 
 
