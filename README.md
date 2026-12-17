@@ -476,6 +476,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 453 – LeetCode 2088: Count Fertile Pyramids in a Land](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land) – 14 Dec 2026
 - ✅ [Day 454 – LeetCode 1992: Find All Groups of Farmland](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1992.%20Find%20All%20Groups%20of%20Farmland) – 15 Dec 2026
 - ✅ [Day 455 – LeetCode 3738: Longest Non-Decreasing Subarray After Replacing at Most One Element](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) – 16 Dec 2026
+- ✅ [Day 456 – LeetCode 3872: Longest Arithmetic Sequence After Changing At Most One Element](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element) – 17 Dec 2026
 
 
 
