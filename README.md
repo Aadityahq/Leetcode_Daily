@@ -477,8 +477,9 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 454 – LeetCode 1992: Find All Groups of Farmland](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1992.%20Find%20All%20Groups%20of%20Farmland) – 15 Dec 2026
 - ✅ [Day 455 – LeetCode 3738: Longest Non-Decreasing Subarray After Replacing at Most One Element](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) – 16 Dec 2026
 - ✅ [Day 456 – LeetCode 3872: Longest Arithmetic Sequence After Changing At Most One Element](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element) – 17 Dec 2026
-
-
+- ✅ [Day 457 – LeetCode 3500: Minimum Cost to Divide Array Into Subarrays](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) – 18 Dec 2026
+- ✅ [Day 458 – LeetCode 1961: Check If String Is a Prefix of Array](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array) – 19 Dec 2026
+- ✅ [Day 459 – LeetCode 2104: Sum of Subarray Ranges](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2104.%20Sum%20of%20Subarray%20Ranges) – 20 Dec 2026
 
 
 
