@@ -481,7 +481,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 458 – LeetCode 1961: Check If String Is a Prefix of Array](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array) – 19 Dec 2026
 - ✅ [Day 459 – LeetCode 2104: Sum of Subarray Ranges](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2104.%20Sum%20of%20Subarray%20Ranges) – 20 Dec 2026
 - ✅ [Day 460 – LeetCode 2060: Check if an Original String Exists Given Two Encoded Strings](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings) – 21 Dec 2026
-
+- ✅ [Day 461 – LeetCode 3545: Minimum Deletions for At Most K Distinct Characters](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) – 22 Dec 2026
 
 
 
