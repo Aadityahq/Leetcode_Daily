@@ -485,6 +485,9 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 462 – LeetCode 2262: Total Appeal of A String](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2262.%20Total%20Appeal%20of%20A%20String) – 23 Dec 2026
 - ✅ [Day 463 – LeetCode 319: Bulb Switcher](https://github.com/Aadityahq/Leetcode_Daily/tree/main/319.%20Bulb%20Switcher) – 24 Dec 2026
 - ✅ [Day 464 – LeetCode 672: Bulb Switcher II](https://github.com/Aadityahq/Leetcode_Daily/tree/main/672.%20Bulb%20Switcher%20II) – 25 Dec 2026
+- ✅ [Day 465 – LeetCode 3842: Toggle Light Bulbs](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3842.%20Toggle%20Light%20Bulbs) – 26 Dec 2026
+
+
 
 ---
 
