@@ -487,7 +487,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 464 – LeetCode 672: Bulb Switcher II](https://github.com/Aadityahq/Leetcode_Daily/tree/main/672.%20Bulb%20Switcher%20II) – 25 Dec 2026
 - ✅ [Day 465 – LeetCode 3842: Toggle Light Bulbs](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3842.%20Toggle%20Light%20Bulbs) – 26 Dec 2026
 - ✅ [Day 466 – LeetCode 3894: Traffic Signal Color](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3894.%20Traffic%20Signal%20Color) – 27 Dec 2026
-
+- ✅ [Day 467 – LeetCode 3964: Minimum Lights to Illuminate a Road](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road) – 28 Dec 2026
 
 ---
 
