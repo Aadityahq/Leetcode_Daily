@@ -488,6 +488,7 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 465 – LeetCode 3842: Toggle Light Bulbs](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3842.%20Toggle%20Light%20Bulbs) – 26 Dec 2026
 - ✅ [Day 466 – LeetCode 3894: Traffic Signal Color](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3894.%20Traffic%20Signal%20Color) – 27 Dec 2026
 - ✅ [Day 467 – LeetCode 3964: Minimum Lights to Illuminate a Road](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road) – 28 Dec 2026
+- ✅ [Day 468 — LeetCode 3530: Maximum Profit from Valid Topological Order in DAG](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) — 29 Dec 2026
 
 ---
 
