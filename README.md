@@ -491,7 +491,8 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 468 — LeetCode 3530: Maximum Profit from Valid Topological Order in DAG](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) — 29 Dec 2026
 - ✅ [Day 469 – LeetCode 2053: Kth Distinct String in an Array](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2053.%20Kth%20Distinct%20String%20in%20an%20Array) – 30 Dec 2026
 - ✅ [Day 470 – LeetCode 1791: Find Center of Star Graph](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1791.%20Find%20Center%20of%20Star%20Graph) – 31 Dec 2026
-- ✅ [Day 471 – LeetCode 1796: Second Largest Digit in a String](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1796.%20Second%20Largest%20Digit%20in%20a%20String) – 1 Jan 2027
+- ✅ [Day 472 – LeetCode 278: First Bad Version](https://github.com/Aadityahq/Leetcode_Daily/tree/main/278.%20First%20Bad%20Version) – 01 Jan 2027
+- ✅ [Day 471 – LeetCode 1796: Second Largest Digit in a String](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1796.%20Second%20Largest%20Digit%20in%20a%20String) – 02 Jan 2027
 
 
 
