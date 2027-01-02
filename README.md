@@ -486,11 +486,16 @@ This project is aimed at building consistency, improving problem-solving skills,
 - ✅ [Day 463 – LeetCode 319: Bulb Switcher](https://github.com/Aadityahq/Leetcode_Daily/tree/main/319.%20Bulb%20Switcher) – 24 Dec 2026
 - ✅ [Day 464 – LeetCode 672: Bulb Switcher II](https://github.com/Aadityahq/Leetcode_Daily/tree/main/672.%20Bulb%20Switcher%20II) – 25 Dec 2026
 - ✅ [Day 465 – LeetCode 3842: Toggle Light Bulbs](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3842.%20Toggle%20Light%20Bulbs) – 26 Dec 2026
-- ✅ [Day 466 – LeetCode 3894: Traffic Signal Color](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3894.%20Traffic%20Signal%20Color) – 27 Dec 2026
+- ✅ [Day 466 – LeetCode 3894: Traffic Signal Color](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3894.%z20Traffic%20Signal%20Color) – 27 Dec 2026
 - ✅ [Day 467 – LeetCode 3964: Minimum Lights to Illuminate a Road](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road) – 28 Dec 2026
 - ✅ [Day 468 — LeetCode 3530: Maximum Profit from Valid Topological Order in DAG](https://github.com/Aadityahq/Leetcode_Daily/tree/main/3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) — 29 Dec 2026
 - ✅ [Day 469 – LeetCode 2053: Kth Distinct String in an Array](https://github.com/Aadityahq/Leetcode_Daily/tree/main/2053.%20Kth%20Distinct%20String%20in%20an%20Array) – 30 Dec 2026
 - ✅ [Day 470 – LeetCode 1791: Find Center of Star Graph](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1791.%20Find%20Center%20of%20Star%20Graph) – 31 Dec 2026
+- ✅ [Day 471 – LeetCode 1796: Second Largest Digit in a String](https://github.com/Aadityahq/Leetcode_Daily/tree/main/1796.%20Second%20Largest%20Digit%20in%20a%20String) – 1 Jan 2027
+
+
+
+
 
 
 
